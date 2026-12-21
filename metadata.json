@@ -1,0 +1,6 @@
+{
+  "name": "Timberline",
+  "description": "3D alpine wilderness hunting simulation with realistic ballistics, optical scope, and procedural wildlife.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
